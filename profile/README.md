@@ -1,5 +1,10 @@
 <p align="center">
-  <a href="https://slobodata.github.io/"><img src="https://slobodata.github.io/images/logo-mark.svg" width="120" alt="SloboData mark"></a>
+  <a href="https://slobodata.github.io/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://slobodata.github.io/images/logo-mark-white.svg">
+      <img src="https://slobodata.github.io/images/logo-mark.svg" width="120" alt="SloboData mark">
+    </picture>
+  </a>
 </p>
 
 <h1 align="center">SloboData</h1>
