@@ -12,7 +12,7 @@
 <p align="center"><strong>Open data portals, built on CKAN.</strong><br>
 Sloboda is Macedonian for freedom. SloboData is free, open data.</p>
 
-We design, build and run open data portals for governments, cities and organisations that want to publish data people can actually use: state and city portals in the United States and Australia so far, on Docker and Kubernetes. Formerly known as SivaksIT.
+We design, build and run open data portals for governments, cities and organisations that want to publish data people can actually use: state and city portals in the United States and Australia so far. Formerly known as SivaksIT.
 
 ## What we do
 
