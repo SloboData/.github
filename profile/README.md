@@ -20,11 +20,6 @@ We design, build and run open data portals for governments, cities and organisat
 - **Custom extensions and themes.** Dataset schemas, map views, branded themes and workflows CKAN does not have out of the box, written the way the core project writes them and published as open source.
 - **Harvesting, migrations and upgrades.** Harvesters for the systems you already run, moves between CKAN releases, and ongoing upgrades.
 
-## Portals we have worked on
-
-- [data.dathere.com](https://data.dathere.com), the datHere open data portal
-- Texas Water Data Hub
-
 ## We work with
 
 [NexRow](https://www.nexrow.com) · [datHere](https://www.dathere.com)
