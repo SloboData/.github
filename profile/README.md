@@ -1,7 +1,7 @@
 <p align="center">
   <a href="https://slobodata.github.io/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://slobodata.github.io/images/logo-mark-white.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="https://slobodata.github.io/images/logo-mark-dark.svg">
       <img src="https://slobodata.github.io/images/logo-mark.svg" width="120" alt="SloboData mark">
     </picture>
   </a>
@@ -29,7 +29,7 @@ We design, build and run open data portals for governments, cities and organisat
 
 ## Team
 
-[Konstantin Sivakov](https://github.com/tino097) · [Zoran Pandovski](https://github.com/zoranpandovski)
+[Konstantin Sivakov](https://github.com/tino097) · [Zoran Pandovski](https://github.com/zoranpandovski) · [more on the team page](https://slobodata.github.io/team.html)
 
 ## Contact
 
