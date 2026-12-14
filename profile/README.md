@@ -21,7 +21,7 @@ We design, build and run open data portals for governments, cities and organisat
 - **Harvesting, migrations and upgrades.** Harvesters for the systems you already run, moves between CKAN releases, and ongoing upgrades.
 - **AI on top of your data.** Natural-language search and chat over datasets, automatic metadata and descriptions, quality checks, built on the portal's API so the data stays under your control.
 - **Datasets you can rely on.** Schemas, validators and pipelines that turn spreadsheets and exports into versioned, documented datasets with checks on every change.
-- **Apps built on open data.** Mobile and web apps on top of public datasets. Our own Parking Zona, a one-tap SMS parking app for North Macedonia, is in development.
+- **Apps built on open data.** Mobile and web apps on top of public datasets, built offline first on the portal's API.
 
 ## We work with
 
