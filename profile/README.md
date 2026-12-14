@@ -31,7 +31,7 @@ We design, build and run open data portals for governments, cities and organisat
 
 ## Team
 
-[Konstantin Sivakov](https://github.com/tino097) · [Tome Cirun](https://github.com/TomeCirun) · [Zoran Pandovski](https://github.com/zoranpandovski)
+[Konstantin Sivakov](https://github.com/tino097) · [Zoran Pandovski](https://github.com/zoranpandovski)
 
 ## Contact
 
